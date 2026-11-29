@@ -1,8 +1,8 @@
-# Dhawily: custom neon signs
+# Dhawily: custom neon signs (first version)
 
-Website for **Dhawily**, the custom neon sign business I co-founded in Tunisia. Customers design their own sign and see the price instantly.
+First version of the website for **Dhawily**, the custom neon sign business I co-founded in Tunisia. Customers design their own sign and see the price instantly.
 
-**Live:** https://dhawily-site.vercel.app/?lang=en
+The live site ([dhawily-site.vercel.app](https://dhawily-site.vercel.app/?lang=en)) now runs on a newer, private codebase. This repo is the original prototype.
 
 ## Features
 
